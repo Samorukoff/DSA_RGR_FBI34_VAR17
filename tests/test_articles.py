@@ -209,4 +209,4 @@ def test_empty_title(client):
         headers=headers("author"),
         json={"title": "", "content": "Text"},
     )
-    assert response.status_code == 201
+    assert response.status_code == 422
