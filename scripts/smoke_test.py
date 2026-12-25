@@ -19,7 +19,7 @@ def main():
             status, health = request("/health")
             if status == 200 and health == {"status": "ok", "db": "ok"}:
                 break
-        except (URLError, TimeoutError):
+        except (URLError, TimeoutError, ConnectionError):
             pass
         time.sleep(2)
     else:
