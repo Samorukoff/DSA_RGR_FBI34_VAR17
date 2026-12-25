@@ -12,6 +12,8 @@ docker compose up -d --build
 
 Swagger: http://localhost:8000/docs
 
+Проверка работоспособности: http://localhost:8000/health
+
 ## Проверка
 
 ```powershell

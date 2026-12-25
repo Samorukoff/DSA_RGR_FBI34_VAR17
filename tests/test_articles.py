@@ -202,3 +202,11 @@ def test_health(client):
     response = client.get("/health")
     assert response.status_code == 200
     assert response.json() == {"status": "ok", "db": "ok"}
+
+def test_empty_title(client):
+    response = client.post(
+        BASE,
+        headers=headers("author"),
+        json={"title": "", "content": "Text"},
+    )
+    assert response.status_code == 422
